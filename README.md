@@ -503,6 +503,6 @@ write are not atomic (C-8).
 ## Author
 
 **Stephanie Lin, Yen Yu**
-Personal project · April – July 2026 · Taipei
+Personal project · April – September 2026 · Taipei
 
 Built and used daily against live third-party services. Shared for portfolio purposes.
