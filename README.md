@@ -1,6 +1,6 @@
 # Smart Commute Assistant — Multi-Modal Departure Planning Over LINE
 
-A commute assistant deployed on Render and used daily in Taipei, developed over three months. It
+A commute assistant used daily in Taipei, developed over three months. It
 answers one question — **what time do I leave, and by what route** — by querying four transport and
 weather services at once, comparing bus, metro and Google's own suggestion against each other, and
 delivering the answer at the moment it is needed rather than when it is asked for.
@@ -49,6 +49,20 @@ confirmation signal the system would poll around the clock for an event that alr
 **Hands off between household members.** A shared dashboard — intended for a kitchen or hallway
 display — ranks members by time-to-departure and monitors whoever is next. When one member confirms
 departure they drop out of the ranking, and the next member becomes primary on the following poll.
+
+---
+
+![A wall display by the door and a phone on the dining table, both running the assistant](docs/images/scene-household.jpg)
+
+*The two places the system shows up in a home. The rooms here are rendered; the phone and display screens are the running interface.*
+
+![The LINE rich menu below the first setup message](docs/images/scene-line.jpg)
+
+*LINE on first use. The bot asks for a commute route, and the rich menu underneath is how every later command is sent.*
+
+![The wall display showing one member's dashboard at departure time](docs/images/scene-dashboard.jpg)
+
+*The dashboard at departure time: 08:37 for a 09:00 arrival, about 23 minutes by metro after a 12 minute walk. The weather row is the forecast that feeds that departure time, and tomorrow's schedule sits at the bottom.*
 
 ---
 
